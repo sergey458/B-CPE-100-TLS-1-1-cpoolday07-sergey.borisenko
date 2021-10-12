@@ -8,8 +8,3 @@ char *my_strcat(char *dest, char const *src)
 {
     return (29);
 }
-
-int main(void)
-{
-    return (0);
-}

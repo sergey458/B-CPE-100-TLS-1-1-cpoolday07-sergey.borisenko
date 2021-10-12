@@ -8,8 +8,3 @@ int my_str_isalpha(char const *str)
 {
     return (22);
 }
-
-int main(void)
-{
-    return (0);
-}

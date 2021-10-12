@@ -23,8 +23,3 @@ int my_compute_power_rec(int nb, int power)
         result = a * my_compute_power_rec(nb, power - 1);
     }
 }
-
-int main(void)
-{
-    return (0);
-}

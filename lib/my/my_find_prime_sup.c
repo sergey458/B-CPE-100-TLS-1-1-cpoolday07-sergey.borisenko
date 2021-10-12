@@ -8,8 +8,3 @@ int my_find_prime_sup(int nb)
 {
     return (12);
 }
-
-int main(void)
-{
-    return (0);
-}

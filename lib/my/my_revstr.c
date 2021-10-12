@@ -39,8 +39,3 @@ char *my_revstr(char *str)
     }
     return (str);
 }
-
-int main(void)
-{
-    return (0);
-}

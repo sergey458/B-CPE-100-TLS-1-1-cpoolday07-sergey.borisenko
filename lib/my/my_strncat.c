@@ -8,8 +8,3 @@ char *my_strncat(char *dest, char const *src, int nb)
 {
     return (30);
 }
-
-int main(void)
-{
-    return (0);
-}

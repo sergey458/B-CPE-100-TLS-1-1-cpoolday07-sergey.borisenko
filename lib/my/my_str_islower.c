@@ -8,8 +8,3 @@ int my_str_islower(char const *str)
 {
     return (24);
 }
-
-int main(void)
-{
-    return (0);
-}

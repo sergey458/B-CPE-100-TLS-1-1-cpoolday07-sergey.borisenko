@@ -8,8 +8,3 @@ int my_str_isprintable(char const *str)
 {
     return (26);
 }
-
-int main(void)
-{
-    return (0);
-}

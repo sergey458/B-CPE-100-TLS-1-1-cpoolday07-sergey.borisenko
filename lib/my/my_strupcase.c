@@ -8,8 +8,3 @@ char *my_strupcase(char *str)
 {
     return (19);
 }
-
-int main(void)
-{
-    return (0);
-}

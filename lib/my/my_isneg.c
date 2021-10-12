@@ -15,8 +15,3 @@ int my_isneg(int nb)
  	return (b);
     }
 }
-
-int main(void)
-{
-    return (0);
-}

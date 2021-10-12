@@ -12,8 +12,3 @@ int my_strlen(char const *str)
     }
     return (i);
 }
-
-int main(void)
-{
-    return (0);
-}

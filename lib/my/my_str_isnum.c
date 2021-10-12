@@ -8,8 +8,3 @@ int my_str_isnum(char const *str)
 {
     return (23);
 }
-
-int main(void)
-{
-    return (0);
-}

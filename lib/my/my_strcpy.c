@@ -15,8 +15,3 @@ char *my_strcpy(char *dest, char const *src)
     dest[i] = "\0";
     return (dest);
 }
-
-int main(void)
-{
-    return (0);
-}

@@ -13,8 +13,3 @@ int my_putstr(char const *str)
     }
     return (str);
 }
-
-int main(void)
-{
-    return (0);
-}

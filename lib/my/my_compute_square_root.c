@@ -8,8 +8,3 @@ int my_compute_square_root(int nb)
 {
     return (10);
 }
-
-int main(void)
-{
-    return (0);
-}

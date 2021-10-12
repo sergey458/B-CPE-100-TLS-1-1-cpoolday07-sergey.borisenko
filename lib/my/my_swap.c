@@ -13,8 +13,3 @@ void my_swap(int *a, int *b)
     *b = n;
     return (a, b);
 }
-
-int main(void)
-{
-    return (0);
-}

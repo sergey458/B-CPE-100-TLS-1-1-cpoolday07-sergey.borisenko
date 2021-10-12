@@ -8,8 +8,3 @@ char *my_strcapitalize(char *str)
 {
     return (21);
 }
-
-int main(void)
-{
-    return (0);
-}

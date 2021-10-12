@@ -8,8 +8,3 @@ int my_getnbr(char const *str)
 {
     return (7);
 }
-
-int main(void)
-{
-    return (0);
-}

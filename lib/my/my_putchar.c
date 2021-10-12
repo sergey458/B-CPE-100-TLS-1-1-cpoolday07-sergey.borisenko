@@ -8,8 +8,3 @@ void my_putchar(char c)
 {
     return (1);
 }
-
-int main(void)
-{
-    return (0);
-}

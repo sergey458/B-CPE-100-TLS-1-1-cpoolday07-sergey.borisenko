@@ -8,8 +8,3 @@ char *my_strlowcase(char *str)
 {
     return (20);
 }
-
-int main(void)
-{
-    return (0);
-}

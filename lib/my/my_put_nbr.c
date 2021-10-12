@@ -8,8 +8,3 @@ int my_put_nbr(int nb)
 {
     return (3);
 }
-
-int main(void)
-{
-    return (0);
-}

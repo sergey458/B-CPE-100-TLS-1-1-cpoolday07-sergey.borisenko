@@ -8,8 +8,3 @@ int my_is_prime(int nb)
 {
     return (11);
 }
-
-int main(void)
-{
-    return (0);
-}

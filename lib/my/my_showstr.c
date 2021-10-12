@@ -8,8 +8,3 @@ int my_showstr(char const *str)
 {
     return (27);
 }
-
-int main(void)
-{
-    return (0);
-}
