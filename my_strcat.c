@@ -17,5 +17,6 @@ char *my_strcat(char *dest, char const *src)
         j = j + 1;
         i = i + 1;
     }
+    dest[i] = '\0';
     return (dest);
 }
